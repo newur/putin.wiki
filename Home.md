@@ -7,12 +7,12 @@ Turn touch display by 90 degrees
 - create a file under /home/pi/.config/autostart/autostartFixTouchInput.sh
 -- paste in the following content 
 
-`[Desktop Entry]`
-`Comment=`
-`Exec=/home/pi/fixTouchInput.sh`
-`Name=fixTouchInput.sh`
-`Path=/home/pi`
-`Type=Application`
+`[Desktop Entry]
+Comment=
+Exec=/home/pi/fixTouchInput.sh
+Name=fixTouchInput.sh
+Path=/home/pi
+Type=Application`
 
 - in the file /home/pi/fixTouchInput.sh you use the 'xinput...' command from above
 - as on screen keyboard I installed matchbox-keyboard (requires restart). It is in the raspbian repository, but in a very old version. So a newer or other tool might work better.
