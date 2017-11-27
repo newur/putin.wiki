@@ -8,6 +8,7 @@ Turn touch display by 90 degrees
 -- paste in the following content 
 
 `[Desktop Entry]
+
 Comment=
 Exec=/home/pi/fixTouchInput.sh
 Name=fixTouchInput.sh
