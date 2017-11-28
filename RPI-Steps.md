@@ -16,7 +16,7 @@
 ## Set hostname
 1. Enter: sudo raspi-config
 2. Choose '2. Hostname'
-3. Enter 'sonofcalenda'
+3. Enter 'sonofcalendar'
 
 ## Change keyboard layout
 1. Enter: sudo raspi-config
