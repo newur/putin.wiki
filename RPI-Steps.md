@@ -54,7 +54,7 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 4. Reboot for changes to take place
 
 ## Rotate touch
-1.
+1. Enter: sudo apt-get install xinput
 2. Go to "Applications->Settings->Sessions and Startup->Autostart Applications"
 3. Add a new entry
 > name:'rotate touch'
