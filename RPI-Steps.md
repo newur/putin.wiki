@@ -84,3 +84,10 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 ## Install chromium
 1. Install chromium
 > sudo apt-get -y install chromium-browser
+
+## Autostart chromium with certain website in kiosk mode
+1. Change sonofcalendar.sh startup script
+> sudo nano /home/pi/sonofcalendar.sh
+2. Add the following line to the end of the file
+> /usr/bin/chromium-browser --noerrdialogs --disable-session-crashed-bubble --disable-infobars --kiosk http://www.website.com
+3. Reboot for changes to take place
