@@ -60,5 +60,11 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 > command: xinput --set-prop 'Advanced Silicon S.A. CoolTouch(TM) System' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1
 3. Reboot for changes to take place 
 
+## Auto login
+1. Enter: sudo raspi-config
+2. Choose '3 Boot Options'
+3. Choose 'B4 Desktop Autologin'
+4. Reboot
+
 ## Install chromium
 1. Enter: sudo apt-get -y install chromium-browser
