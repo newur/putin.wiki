@@ -39,4 +39,12 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 ## Install graphical desktop
 1. Enter: sudo apt-get -y install Xfce4
 2. Enter: sudo update-alternatives --config x-session-manager and select option '/usr/bin/Xfce4-session'
+3. Reboot for changes to take place
 
+## Disable overscan
+1. Enter: sudo nano /boot/config.txt
+2. Change line '#disable_overscan=1' to 'disable_overscan=1'
+3. Save file
+4. Reboot for changes to take place
+
+## Install chromium
