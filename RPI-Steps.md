@@ -29,9 +29,9 @@
 ## Set up wifi via command line
 1. Change wpa_supplicant.conf: sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 2. Add the following to the end of the file
->  network={
->     ssid="testing"
->     psk="testingPassword"
+>  network={<br>
+>     ssid="testing"<br>
+>     psk="testingPassword"<br>
 > }
 3. Reboot for changes to take place
 Find further information [here.](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
@@ -56,12 +56,12 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 ## Rotate touch
 1. Enter: sudo apt-get install xinput
 2. Create a file /home/pi/.config/autostart/sonofcalendar.desktop with the following content:
-> [Desktop Entry]
-> Type=Application
-> Name=sonofcalendar
-> Exec=/home/pi/sonofcalendar.sh
+> [Desktop Entry]<br>
+> Type=Application<br>
+> Name=sonofcalendar<br>
+> Exec=/home/pi/sonofcalendar.sh<br>
 3. Create a file /home/pi/sonofcalendar.sh with the following content:
-> #! /bin/sh
+> #! /bin/sh<br>
 > xinput --set-prop 'Advanced Silicon S.A. CoolTouch(TM) System' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1
 4. Reboot for changes to take place 
 
