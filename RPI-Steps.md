@@ -55,10 +55,14 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 
 ## Rotate touch
 1. Enter: sudo apt-get install xinput
-2. Go to "Applications->Settings->Sessions and Startup->Autostart Applications"
-3. Add a new entry
-> name:'rotate touch'
-> command: xinput --set-prop 'Advanced Silicon S.A. CoolTouch(TM) System' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1
+2. Create a file /home/pi/.config/autostart/sonofcalendar.desktop with the following content:
+> [Desktop Entry]
+> Type=Application
+> Name=sonofcalendar
+> Exec=/home/pi/sonofcalendar.sh
+3. Create a file /home/pi/sonofcalendar.sh with the following content:
+> #! /bin/sh
+> xinput --set-prop 'Advanced Silicon S.A. CoolTouch(TM) System' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1
 4. Reboot for changes to take place 
 
 ## Auto login
