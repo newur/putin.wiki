@@ -14,47 +14,56 @@
 4. Log in (user: pi, password: raspberry)
 
 ## Set hostname
-1. Enter: sudo raspi-config
+1. Start raspberry config
+> sudo raspi-config
 2. Choose '2. Hostname'
 3. Enter 'sonofcalendar'
 
 ## Change keyboard layout
-1. Enter: sudo raspi-config
+1. Start raspberry config
+> sudo raspi-config
 2. Choose '4 Localisation Options'
 3. Choose 'I3 Change Keyboard Layout'
 4. Select the desired keyboard
 5. Set the desired keyboard layout (e.g. "Deutsch")
-6. Reboot
+6. Reboot for changes to take place
 
 ## Set up wifi via command line
-1. Change wpa_supplicant.conf: sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+1. Change wpa_supplicant.conf
+> sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 2. Add the following to the end of the file
 >  network={<br>
 >     ssid="testing"<br>
 >     psk="testingPassword"<br>
 > }
 3. Reboot for changes to take place
+
 Find further information [here.](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
 
 ## Install graphical desktop
-1. Enter: sudo apt-get -y install Xfce4
-2. Enter: sudo update-alternatives --config x-session-manager and select option '/usr/bin/Xfce4-session'
+1. Install xfce4
+> sudo apt-get -y install Xfce4
+2. Select '/usr/bin/Xfce4-session' as starting option
+> sudo update-alternatives --config x-session-manager 
 3. Reboot for changes to take place
 
 ## Disable overscan
-1. Enter: sudo nano /boot/config.txt
+1. Change boot config
+> sudo nano /boot/config.txt
 2. Change line '#disable_overscan=1' to 'disable_overscan=1'
 3. Save file
 4. Reboot for changes to take place
 
 ## Rotate display
-1. Enter: sudo nano /boot/config.txt
+1. Change boot config
+> sudo nano /boot/config.txt
 2. Add line 'rotate_display=1'
 3. Save file
 4. Reboot for changes to take place
 
 ## Rotate touch
-1. Enter: sudo apt-get install xinput
+1. Install xinput
+> sudo apt-get install xinput
 2. Create a file /home/pi/.config/autostart/sonofcalendar.desktop with the following content:
 > [Desktop Entry]<br>
 > Type=Application<br>
@@ -66,10 +75,12 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 4. Reboot for changes to take place 
 
 ## Auto login
-1. Enter: sudo raspi-config
+1. Start raspberry config
+> sudo raspi-config
 2. Choose '3 Boot Options'
 3. Choose 'B4 Desktop Autologin'
-4. Reboot
+4. Reboot for changes to take place
 
 ## Install chromium
-1. Enter: sudo apt-get -y install chromium-browser
+1. Install chromium
+> sudo apt-get -y install chromium-browser
