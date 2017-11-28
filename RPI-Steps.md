@@ -47,5 +47,18 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 3. Save file
 4. Reboot for changes to take place
 
+## Rotate display
+1. Enter: sudo nano /boot/config.txt
+2. Add line 'rotate_display=1'
+3. Save file
+4. Reboot for changes to take place
+
+## Rotate touch
+1. Go to "Anwendungen->Einstellungen->Sitzungs- und Startverhalten->Automatisch gestartete Anwendungen"
+2. Add a new entry
+name:'rotate touch'
+command: xinput --set-prop 'Advanced Silicon S.A. CoolTouch(TM) System' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1
+3. Reboot for changes to take place 
+
 ## Install chromium
 1. Enter: sudo apt-get -y install chromium-browser
