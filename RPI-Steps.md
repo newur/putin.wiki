@@ -54,11 +54,12 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 4. Reboot for changes to take place
 
 ## Rotate touch
-1. Go to "Anwendungen->Einstellungen->Sitzungs- und Startverhalten->Automatisch gestartete Anwendungen"
-2. Add a new entry
+1.
+2. Go to "Applications->Settings->Sessions and Startup->Autostart Applications"
+3. Add a new entry
 > name:'rotate touch'
 > command: xinput --set-prop 'Advanced Silicon S.A. CoolTouch(TM) System' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1
-3. Reboot for changes to take place 
+4. Reboot for changes to take place 
 
 ## Auto login
 1. Enter: sudo raspi-config
