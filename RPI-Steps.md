@@ -48,3 +48,4 @@ Find further information [here.](https://www.raspberrypi.org/documentation/confi
 4. Reboot for changes to take place
 
 ## Install chromium
+1. Enter: sudo apt-get -y install chromium-browser
