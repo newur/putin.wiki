@@ -13,17 +13,30 @@
 3. Put the sd card in your RPi and power on your RPi
 4. Log in (user: pi, password: raspberry)
 
-
-## [Optional] Change keyboard layout
+## Set hostname
 1. Enter: sudo raspi-config
-2. Choose Internationalization menu
-3. Choose keyboard setup menu
+2. Choose '2. Hostname'
+3. Enter 'sonofcalenda'
 
-## [Optional] Set up wifi via command line
-1. Enter: wpa_passphrase "testing" "testingPassword"
-2. Change wpa_supplicant.conf: sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
-3. Add the following to the end of the file
+## Change keyboard layout
+1. Enter: sudo raspi-config
+2. Choose '4 Localisation Options'
+3. Choose 'I3 Change Keyboard Layout'
+4. Select the desired keyboard
+5. Set the desired keyboard layout (e.g. "Deutsch")
+6. Reboot
+
+## Set up wifi via command line
+1. Change wpa_supplicant.conf: sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+2. Add the following to the end of the file
 >  network={
 >     ssid="testing"
 >     psk="testingPassword"
 > }
+3. Reboot for changes to take place
+Find further information [here.](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
+
+## Install graphical desktop
+1. Enter: sudo apt-get -y install Xfce4
+2. Enter: sudo update-alternatives --config x-session-manager and select option '/usr/bin/Xfce4-session'
+
